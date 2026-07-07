@@ -1,0 +1,6 @@
+{
+  "name": "Project Pulse AI",
+  "description": "An AI-powered Decision Intelligence Platform for construction projects that predicts risks and recommends optimization actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
